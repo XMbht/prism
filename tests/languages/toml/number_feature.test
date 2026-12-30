@@ -11,6 +11,9 @@
 0xDEADBEEF
 0xdeadbeef
 0xdead_beef
+0xzzzz
+0x123g
+0xdead_g
 
 0o0123_4567
 0o755
@@ -50,6 +53,7 @@ nan
 	["number", "0xDEADBEEF"],
 	["number", "0xdeadbeef"],
 	["number", "0xdead_beef"],
+	"0xzzzz\n0x123g\n0xdead_g",
 
 	["number", "0o0123_4567"],
 	["number", "0o755"],
